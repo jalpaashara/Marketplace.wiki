@@ -1,4 +1,4 @@
-## Welcome to the Marketplace wiki!## Welcome to the Marketplace wiki!
+## Welcome to the Marketplace wiki!
 
 Pace Marketplace is an online platform to buy and sell among the university students making the life of students easy by giving them a platform to buy and sell things with ease.
 
