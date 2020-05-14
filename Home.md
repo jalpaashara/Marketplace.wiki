@@ -1,8 +1,13 @@
-## Welcome to the Marketplace wiki!
+# Team 2
+![picture](https://github.com/meghagodwal/Capstone-Project/blob/master/Team2.png)
 
-Pace Marketplace is an online platform to buy and sell among the university students making the life of students easy by giving them a platform to buy and sell things with ease.
+# Description
 
-This web application assures you of a great shopping experience where you can Buy and Sell from wide selection across categories. You can browse and search for your desired products by product name or category.
+                             Welcome to Pace Market Place!
+
+Pace Market Place is an online place to buy and sell locally !! It's time to make the life of students easy by giving them a platform to buy and sell things with ease.
+
+This web application assures you of a great shopping experience where you can Buy and Sell from wide selection across categories. You can browse and view your desired products by product name or category.
 Here you’ll find a wide selection of like-new products, from vintage clothes, antique furniture, used books, and retro games, to electronics! 
 
 # Team Members 
@@ -13,25 +18,48 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * Mizanur Rahman Murad: mm62060p@pace.edu
 * Ravi Teja Gajarla: rg49526n@pace.edu
 
-# Deliverables
-## Presentations
 
-* [Presentation 1](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EbMQtP5RB_ZDhfiTlUeEEXIBIbDLExQhS5yfMYEWWyWOrw?e=sjVaxV)
-* [Presentation 2](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ERPHYkikHFZEgG1803R50fkBUPeFr3YPENSX9CN7wDaGGA?e=UqTVqI)
+# Presentations
 
+* [Presentation I](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EbMQtP5RB_ZDhfiTlUeEEXIBYFjzo-2dWF_3A9s3yMjRPg?e=XGLs4q)
+* [Presentation II](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ERPHYkikHFZEgG1803R50fkB4SSs5eSs_cv2N-YyaAHQNA?e=bKk3bS)
+* [Presentation III](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EbJGXojlK7JEjDQ5q7DFkeUBWGzUeEuPBoHok6Yq1uM71w?e=4iDmHL)
 
-## Demo Videos
+# Product Backlog
+[Product Backlog](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EUrW9stdXbRDmDhXeuXQRukBU0RWcZ9PWTqZoXqn151r4A?e=kCuTOF)
+
+# Sprints and Retrospectives
+
+* [Sprint I](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EdoVpDeLxK1GtXwwJCInM84BO6oDXvtvdUFCUSII1wvDMw?e=SpgJCa)
+* [Sprint II](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EQbPrkw8LNRJjXkWbzshe1QBt5Kz0Uxbq5qbkTLystYqHw?e=Xpg4X9)
+* [Sprint III](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/EWy64Bblv6FPiCXRpUsofKcBFmpbTpgnAlpQlYHPQX_zpw?e=V0S9mL)
+* [Sprint IV](https://paceuniversity-my.sharepoint.com/:p:/g/personal/rg49526n_pace_edu/ETifN0_WQH5MqIdVyJ-AgtUB6kVLHqQ-A4DUBc60K2KAzQ?e=fQjowv)
+
+# Test Cases
+[Test Cases](https://paceuniversity-my.sharepoint.com/:x:/g/personal/rg49526n_pace_edu/EQwFfeIXj8lGks4dLeivHlYBMrMjlyOa2Q3DZ8IVc9e36A?e=b04AmS)
+
+# Demo Video
 * [Video 1](https://screencast-o-matic.com/embed?sc=cYelFlxOmq&v=5&ff=1)
+* [Final Video](https://screencast-o-matic.com/watch/cYh2F3kiGq)
 
-# Tools and Technology 
+# Technical Paper
+[Technical Paper](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EYVyWNqBeGlCmj6gXKeh8GkBepKKAtw8RLlINKnqTtSLoA?e=G4T6SD)
+
+# Source Code
+* [https://github.com/meghagodwal/Capstone-Project](https://github.com/meghagodwal/Capstone-Project)
+* [API Code](https://github.com/ravitejagrt/pmp-api)
+
+# User Manual
+
+[User Manual](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EUBR0ZqLUiNHq8bi-q-o204BDTy_XR4v3v0boR0wvotgrw?e=fYyHGc)
+
+# Technologies Used 
 * Python
-* Angularjs/Reactjs
+* Angularjs
 * MySQL/Firebase
 
 
 # Communication
+* Zoom meeting
 * Sharepoint
-* In-person meetings
-* In-class meetings
-* Zoom meetings
-
+* In-class meeting
