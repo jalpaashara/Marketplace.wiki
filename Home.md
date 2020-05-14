@@ -1,6 +1,3 @@
-# Team 2
-![picture](https://github.com/meghagodwal/Capstone-Project/blob/master/Team2.png)
-
 # Description
 
                              Welcome to Pace Market Place!
