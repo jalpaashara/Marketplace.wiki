@@ -43,8 +43,8 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 [Technical Paper](https://paceuniversity-my.sharepoint.com/:b:/g/personal/rg49526n_pace_edu/EYVyWNqBeGlCmj6gXKeh8GkBepKKAtw8RLlINKnqTtSLoA?e=G4T6SD)
 
 # Source Code
-* [https://github.com/meghagodwal/Capstone-Project](https://github.com/meghagodwal/Capstone-Project)
-* [API Code](https://github.com/ravitejagrt/pmp-api)
+* [https://github.com/jalpaashara/Marketplace](https://github.com/jalpaashara/Marketplace)
+* [API Code](https://github.com/jalpaashara/Marketplace/blob/master/pmp-api/application.py)
 
 # User Manual
 
@@ -52,7 +52,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 
 # Technologies Used 
 * Python
-* Angularjs
+* Angular
 * MySQL/Firebase
 
 
