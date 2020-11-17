@@ -21,7 +21,9 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [Presentation I](https://drive.google.com/file/d/1auA1dWs2ogbpAo-pTDCQkc_zsMSBPt3w/view?usp=sharing)
 * [Presentation II](https://drive.google.com/file/d/1GbxuU7nAHIRXtcDwvkKYoACjyNjaH2OM/view?usp=sharing)
 * [Presentation III](https://drive.google.com/file/d/18irYBTC6xjnb36VB7MZrBVI8mHuuuay-/view?usp=sharing)
-* [Presentation IV](https://drive.google.com/drive/folders/1baW8u3jZ-SiQDQ0IA29wL2d_-7W2Gqc6)
+* [Presentation IV](https://drive.google.com/file/d/1ozKoSnVGLnVPfp0R3WV5gl-MRNWgJc9f/view?usp=sharing)
+* [Presentation V](https://drive.google.com/file/d/1SQ5WWAYcWLFJ4dubxknfypZn7jNhRUhk/view?usp=sharing)
+* [Presentation VI](https://drive.google.com/file/d/19hVOxRQyHaMzYZYkEvjMhli0ldMHjJRC/view?usp=sharing)
 
 # Product Backlog
 [Product Backlog](https://drive.google.com/file/d/1UeMnfqk_JnZypHc_56wKpZQ5uAombo5U/view?usp=sharing)
