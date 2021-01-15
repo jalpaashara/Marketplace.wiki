@@ -11,7 +11,7 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * [Pace Marketplace](https://jalpaashara.github.io/Marketplace)
 
 # Architecture
-![picture](https://drive.google.com/file/d/13DXyXiXlvAc8KCbMRc5-k67RtU2fR3Xt/view?usp=sharing)
+![picture](https://github.com/jalpaashara/Marketplace/blob/master/Architecture_diagram.png)
 
 # Iteration 1
 ## Presentations
