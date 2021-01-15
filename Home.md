@@ -7,17 +7,11 @@ Pace Market Place is an online place to buy and sell locally !! It's time to mak
 This web application assures you of a great shopping experience where you can Buy and Sell from wide selection across categories. You can browse and view your desired products by product name or category.
 Here you’ll find a wide selection of like-new products, from vintage clothes, antique furniture, used books, and retro games, to electronics! 
 
-# Team Members 
-
-* Attender Pal Singh: fa94822n@pace.edu (Product Owner)
-* Jalpa Ashara: ja57884n@pace.edu (Full Stack Developer)
-* Megha Godwal: mg90740n@pace.edu (Scrum Master)
-* Mizanur Rahman Murad: mm62060p@pace.edu (QA Analyst)
-* Ravi Teja Gajarla: rg49526n@pace.edu (Software Developer)
-
 # Website Link
-
 * [Pace Marketplace](https://jalpaashara.github.io/Marketplace)
+
+# Architecture
+![picture](https://drive.google.com/file/d/13DXyXiXlvAc8KCbMRc5-k67RtU2fR3Xt/view?usp=sharing)
 
 # Iteration 1
 ## Presentations
@@ -72,3 +66,10 @@ Here you’ll find a wide selection of like-new products, from vintage clothes, 
 * Zoom meeting
 * Sharepoint
 * In-class meeting
+
+# Team Members 
+* Attender Pal Singh: fa94822n@pace.edu (Product Owner)
+* Jalpa Ashara: ja57884n@pace.edu (Full Stack Developer)
+* Megha Godwal: mg90740n@pace.edu (Scrum Master)
+* Mizanur Rahman Murad: mm62060p@pace.edu (QA Analyst)
+* Ravi Teja Gajarla: rg49526n@pace.edu (Software Developer)
